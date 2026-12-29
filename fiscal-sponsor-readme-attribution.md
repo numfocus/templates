@@ -43,7 +43,8 @@ pay for developer time, professional services, travel, workshops, and a variety 
 ### More 
 
 - The line `[//]: # (numfocus-fiscal-sponsor-attribution)` is required.
-	- We use this to automate checks as part of our sustainability audits.
+	- Some Markdown formatters rewrite it as `[//]: # "numfocus-fiscal-sponsor-attribution"`. Both forms are accepted.
+	- We use this marker to automate checks as part of our sustainability audits.
 - Use your best judgement with regards to grammar 
 (e.g. staring with `The <PROJECT_NAME> uses ...` vs starting with `<PROJECT_NAME> uses...`).
 - If your project doesn't use a standard governance model, then set `PROJECT_GOVERNANCE_MODEL_NAME` to `custom`.
